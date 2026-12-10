@@ -1,3 +1,5 @@
+[![GitHub release](https://img.shields.io/github/v/release/Ben-Janda/LSolver)](https://github.com/Ben-Janda/LSolver/releases) [![Tests](https://github.com/Ben-Janda/LSolver/actions/workflows/pytest.yaml/badge.svg)](https://github.com/Ben-Janda/LSolver/actions/workflows/pytest.yaml) [![License](https://img.shields.io/github/license/Ben-Janda/LSolver)](https://github.com/Ben-Janda/LSolver/blob/master/LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25061072.svg)](https://doi.org/10.5281/zenodo.25061072)
+
 # `LSolver`: Python package for Langevin dynamics simulations
 
 This repository contains the package `LSolver` along with example notebooks demonstrating multiple applications and tests of the package.
