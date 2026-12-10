@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "if you use this software, please cite it using the metadata from this file"
+title: "LSolver"
+version: 0.1.0
+authors:
+  - family-names: "Janda"
+    given-names: "Benedikt"
+    orcid: "https://orcid.org/0009-0009-2584-0325"
+repository-code: "https://github.com/Ben-Janda/LSolver"
+license: "MIT"
