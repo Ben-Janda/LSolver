@@ -47,13 +47,13 @@ Dataclass `LSolver.SimulationConfig` is used for specifying the parameters of th
 Install directly from GitHub:
 
 ```bash
-pip install git+[https://github.com/Ben-Janda/LSolver](https://github.com/Ben-Janda/LSolver)
+pip install git+https://github.com/Ben-Janda/LSolver
 ```
 
 For local development (editable install):
 
 ```bash
-git clone [https://github.com/Ben-Janda/LSolver](https://github.com/Ben-Janda/LSolver)
+git clone https://github.com/Ben-Janda/LSolver
 cd LSolver
 pip install -e .
 ```
