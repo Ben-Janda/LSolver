@@ -44,9 +44,17 @@ Dataclass `LSolver.SimulationConfig` is used for specifying the parameters of th
 
 ## Installation
 
-After cloning or downloading the repository to your PC, open a terminal in the root directory of the repository and run:
+Install directly from GitHub:
 
 ```bash
+pip install git+[https://github.com/Ben-Janda/LSolver](https://github.com/Ben-Janda/LSolver)
+```
+
+For local development (editable install):
+
+```bash
+git clone [https://github.com/Ben-Janda/LSolver](https://github.com/Ben-Janda/LSolver)
+cd LSolver
 pip install -e .
 ```
 
